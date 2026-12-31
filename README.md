@@ -4,7 +4,7 @@
 - 🇧🇷 Brazilian
 - 🇺🇸 Fluent in English
 - 🎮Into game design
-- 💻Computer Scientist
+- 💻Computer Scientist and Digital Forensics
 - ☕Coffee Lover
 
  <div>
